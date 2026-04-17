@@ -104,7 +104,7 @@ async function main() {
     await sleep(120);
   }
 
-  fs.writeFileSync("distribuidoras.csv", lines.join("\n"), "utf8");
+  fs.writeFileSync("clientes.csv", lines.join("\n"), "utf8");
   console.log(`OK: generado clientes.csv con ${places.length} filas.`);
 }
 
